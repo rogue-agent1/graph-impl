@@ -1,7 +1,13 @@
-# graph-impl
-Graph with BFS, DFS, Dijkstra shortest path, and topological sort. Zero dependencies.
+# Graph Impl
+
+Graph library with BFS, DFS, shortest path, components.
+
 ## Usage
+
 ```bash
-python3 graph_impl.py --demo
-python3 graph_impl.py --directed  # interactive
+python3 graph_impl.py
 ```
+
+## License
+
+MIT
